@@ -60,4 +60,21 @@ export const proyectos: Array<Proyectos> = [
     verMas:false,
     urlProyect:"https://facturacion.iloxtelecom.com/adminfacturacion/Portal"
   },
-];
+  {
+    id:4,
+    title: "Modulo de chat interactivo",
+    body: `Uno de mis proyectos más interesantes fue el desarrollo de un módulo de chat interactivo para mejorar la comunicación entre los ejecutivos que trabajan en diferentes departamentos.`,
+    technologies: ["Quasar framework ", "VueJS", ".NetCore6"],
+    image:{
+      src:facturacionImg,
+      alt:"Imagen de ejemplo"
+    },
+    date:"Enero-2026",
+    verMas:false,
+    urlProyect:"https://facturacion.iloxtelecom.com/adminfacturacion/Portal"
+  },
+].toSorted((a,b) => {
+  const dateA = new Date(a.date);
+  const dateB = new Date(b.date);
+  return dateB.getTime() - dateA.getTime();
+})
