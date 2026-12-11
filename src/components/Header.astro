@@ -15,7 +15,7 @@ import Menu from "./Menu.astro";
       <h2 class="text-xl font-extralight">
         Hola, me llamo Marco Antonio y soy....
       </h2>
-      <h1 class="text-5xl font-medium TextColor pb-3">Programador web</h1>
+      <h1 class="text-5xl font-medium TextColor pb-3 hero-title">Programador web</h1>
       <h2 class="text-xl font-extralight">
         Me encanta el desarrollo web por el gran alcance que ofrece.
       </h2>
@@ -62,7 +62,8 @@ import Menu from "./Menu.astro";
             <g
               id="SVGRepo_tracerCarrier"
               stroke-linecap="round"
-              stroke-linejoin="round"></g>
+              stroke-linejoin="round"
+            ></g>
 
             <g id="SVGRepo_iconCarrier">
               <title>send-email</title>
@@ -133,6 +134,24 @@ import Menu from "./Menu.astro";
 </div>
 
 <style>
+  .hero-title {
+    animation: hero-fade-up 0.8s ease-out both;
+  }
+  @keyframes hero-fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-title {
+      animation: none;
+    }
+  }
   .button:hover {
     background-image: var(--gradient-light);
   }
